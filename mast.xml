@@ -2318,7 +2318,7 @@
   </offer>
   <offer id="mast-2677">
     <vendorCode>YH3000</vendorCode>
-    <price>17130.00</price>
+    <price>40000.00</price>
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
@@ -2811,7 +2811,7 @@
   <offer id="mast-3268">
     <vendorCode>ZI-HS14TN</vendorCode>
     <price>72900.00</price>
-    <price_special>54720.00</price_special>
+    <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-3269">
@@ -16575,7 +16575,7 @@
   <offer id="mast-8408">
     <vendorCode>MQ11-4x1250</vendorCode>
     <price>435440.00</price>
-    <price_special></price_special>
+    <price_special>396620.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8409">
