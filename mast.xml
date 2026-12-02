@@ -7480,7 +7480,7 @@
     <vendorCode>DSM200_230V</vendorCode>
     <price>15750.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4914">
     <vendorCode>DSM200PS_230V</vendorCode>
@@ -8224,7 +8224,7 @@
     <vendorCode>ESR1300x1.5</vendorCode>
     <price>131400.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-5163">
     <vendorCode>SS-18</vendorCode>
