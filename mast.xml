@@ -21342,10 +21342,4 @@
     <price_special></price_special>
     <stock_quantity>0</stock_quantity>
   </offer>
-  <offer id="mast-9575">
-    <vendorCode>YH12800Eio</vendorCode>
-    <price>67310.00</price>
-    <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
-  </offer>
 </offers>
