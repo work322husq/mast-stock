@@ -6772,7 +6772,7 @@
     <vendorCode>UBM1070</vendorCode>
     <price>71170.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4544">
     <vendorCode>UBM760</vendorCode>
@@ -9070,7 +9070,7 @@
     <vendorCode>MSM100NEO_400V</vendorCode>
     <price>41220.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-5574">
     <vendorCode>SM100x1220/400V</vendorCode>
@@ -11998,7 +11998,7 @@
     <vendorCode>ESR1300x4.5</vendorCode>
     <price>412230.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-7073">
     <vendorCode>ESR2020x3.5</vendorCode>
@@ -17896,7 +17896,7 @@
     <vendorCode>M-TK 200</vendorCode>
     <price>80940.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8781">
     <vendorCode>BS370H</vendorCode>
