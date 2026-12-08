@@ -5896,7 +5896,7 @@
     <vendorCode>W25</vendorCode>
     <price>96210.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4308">
     <vendorCode>SB4116HM_400V</vendorCode>
@@ -7600,7 +7600,7 @@
     <vendorCode>RD6500S(K)</vendorCode>
     <price>21900.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4949">
     <vendorCode>YH6500S-IV(K)</vendorCode>
