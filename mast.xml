@@ -9406,7 +9406,7 @@
     <vendorCode>BS450_400V</vendorCode>
     <price>211490.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6051">
     <vendorCode>KDP350TOP+DC15</vendorCode>
@@ -12784,7 +12784,7 @@
     <vendorCode>BS-128HDRC/230V</vendorCode>
     <price>49600.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-7349">
     <vendorCode>M-BS370 400V</vendorCode>
