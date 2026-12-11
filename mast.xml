@@ -10594,7 +10594,7 @@
     <vendorCode>LZN20-16 VSD</vendorCode>
     <price>314500.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6494">
     <vendorCode>LZN25-16 VSD</vendorCode>
@@ -19078,7 +19078,7 @@
     <vendorCode>TA65/100L 400V PRO</vendorCode>
     <price>30890.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9045">
     <vendorCode>ZI-MKL620</vendorCode>
@@ -19936,7 +19936,7 @@
     <vendorCode>ECOB-70</vendorCode>
     <price>667000.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9246">
     <vendorCode>H-RS305 VF2000 Eco</vendorCode>
@@ -20452,7 +20452,7 @@
     <vendorCode>SPM-15DT 16BAR</vendorCode>
     <price>351740.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9387">
     <vendorCode>15-02-34</vendorCode>
