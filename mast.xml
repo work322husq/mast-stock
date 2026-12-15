@@ -8481,7 +8481,7 @@
   <offer id="mast-5358">
     <vendorCode>LSR10HQ</vendorCode>
     <price>6120.00</price>
-    <price_special></price_special>
+    <price_special>4560.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-5359">
@@ -10203,7 +10203,7 @@
   <offer id="mast-6345">
     <vendorCode>SH-30</vendorCode>
     <price>269480.00</price>
-    <price_special></price_special>
+    <price_special>231250.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6346">
@@ -10515,25 +10515,25 @@
   <offer id="mast-6480">
     <vendorCode>VA90/200L 400V</vendorCode>
     <price>40710.00</price>
-    <price_special></price_special>
+    <price_special>33680.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6481">
     <vendorCode>ZA65/100L 400V</vendorCode>
     <price>24570.00</price>
-    <price_special></price_special>
+    <price_special>19460.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6482">
     <vendorCode>ZA65/100L 220V</vendorCode>
     <price>24300.00</price>
-    <price_special></price_special>
+    <price_special>21550.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6483">
     <vendorCode>VA65/100L 400V</vendorCode>
     <price>25380.00</price>
-    <price_special></price_special>
+    <price_special>22710.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6484">
@@ -10569,7 +10569,7 @@
   <offer id="mast-6489">
     <vendorCode>ZC-0.12/24L</vendorCode>
     <price>6920.00</price>
-    <price_special></price_special>
+    <price_special>6200.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6490">
@@ -10581,7 +10581,7 @@
   <offer id="mast-6491">
     <vendorCode>2047/50L 220V</vendorCode>
     <price>13030.00</price>
-    <price_special></price_special>
+    <price_special>11660.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6492">
@@ -13803,7 +13803,7 @@
   <offer id="mast-7641">
     <vendorCode>MAST DC15</vendorCode>
     <price>8100.00</price>
-    <price_special></price_special>
+    <price_special>6540.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7642">
@@ -15939,7 +15939,7 @@
   <offer id="mast-8147">
     <vendorCode>SH-5 (220V)</vendorCode>
     <price>85480.00</price>
-    <price_special></price_special>
+    <price_special>74380.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8148">
@@ -16791,19 +16791,19 @@
   <offer id="mast-8470">
     <vendorCode>MOF1390/1100 compact</vendorCode>
     <price>7150.00</price>
-    <price_special></price_special>
+    <price_special>6150.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8471">
     <vendorCode>MOF1390/1100-9L</vendorCode>
     <price>6300.00</price>
-    <price_special></price_special>
+    <price_special>5420.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8472">
     <vendorCode>MOF1390/1100-30L</vendorCode>
     <price>7200.00</price>
-    <price_special></price_special>
+    <price_special>6600.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8473">
