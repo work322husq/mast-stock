@@ -6838,7 +6838,7 @@
     <vendorCode>AT200</vendorCode>
     <price>13700.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4633">
     <vendorCode>HS300</vendorCode>
