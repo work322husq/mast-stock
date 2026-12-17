@@ -214,7 +214,7 @@
     <vendorCode>ZI-ASA550E</vendorCode>
     <price>13770.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-1995">
     <vendorCode>ZI-ASA305A</vendorCode>
@@ -2398,7 +2398,7 @@
     <vendorCode>C1325</vendorCode>
     <price>791120.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-2905">
     <vendorCode>C1212/400V</vendorCode>
@@ -5896,7 +5896,7 @@
     <vendorCode>W25</vendorCode>
     <price>96210.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4308">
     <vendorCode>SB4116HM_400V</vendorCode>
@@ -6040,7 +6040,7 @@
     <vendorCode>Z7016 VARIO</vendorCode>
     <price>37560.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4332">
     <vendorCode>SB4116HN_400V</vendorCode>
@@ -6772,7 +6772,7 @@
     <vendorCode>UBM1070</vendorCode>
     <price>71170.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4544">
     <vendorCode>UBM760</vendorCode>
@@ -6922,7 +6922,7 @@
     <vendorCode>BBM1000</vendorCode>
     <price>37780.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4689">
     <vendorCode>BBM610</vendorCode>
@@ -7510,7 +7510,7 @@
     <vendorCode>DSM150_230V</vendorCode>
     <price>10240.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4921">
     <vendorCode>NTS250SH</vendorCode>
@@ -7594,7 +7594,7 @@
     <vendorCode>TBS6500S(K)</vendorCode>
     <price>21900.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4945">
     <vendorCode>RD6500S(K)</vendorCode>
@@ -8122,7 +8122,7 @@
     <vendorCode>AMB45</vendorCode>
     <price>12320.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-5103">
     <vendorCode>AP-3</vendorCode>
@@ -8152,7 +8152,7 @@
     <vendorCode>M300S</vendorCode>
     <price>77370.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-5108">
     <vendorCode>M250S</vendorCode>
@@ -8224,7 +8224,7 @@
     <vendorCode>ESR1300x1.5</vendorCode>
     <price>131400.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-5163">
     <vendorCode>SS-18</vendorCode>
@@ -9112,7 +9112,7 @@
     <vendorCode>SGA40100AHD</vendorCode>
     <price>2725670.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-5589">
     <vendorCode>FSM25AUTO_400V</vendorCode>
@@ -9376,7 +9376,7 @@
     <vendorCode>TA1377</vendorCode>
     <price>580.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6020">
     <vendorCode>TA1097</vendorCode>
@@ -9400,13 +9400,13 @@
     <vendorCode>HOB260MINI_230V</vendorCode>
     <price>58210.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6050">
     <vendorCode>BS450_400V</vendorCode>
     <price>211490.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6051">
     <vendorCode>KDP350TOP+DC15</vendorCode>
@@ -9754,7 +9754,7 @@
     <vendorCode>TA4154</vendorCode>
     <price>150.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6158">
     <vendorCode>TA1251</vendorCode>
@@ -10132,7 +10132,7 @@
     <vendorCode>TA1135</vendorCode>
     <price>970.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6321">
     <vendorCode>ZI-ED400</vendorCode>
@@ -11944,7 +11944,7 @@
     <vendorCode>BSS1300</vendorCode>
     <price>34320.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-7018">
     <vendorCode>BSS1000</vendorCode>
@@ -12784,7 +12784,7 @@
     <vendorCode>BS-128HDRC/230V</vendorCode>
     <price>49600.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7349">
     <vendorCode>M-BS370 400V</vendorCode>
@@ -12994,13 +12994,13 @@
     <vendorCode>WL12+WF12</vendorCode>
     <price>50320.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7434">
     <vendorCode>ZI-BHDR180</vendorCode>
     <price>26920.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7435">
     <vendorCode>ZI-TS315-230</vendorCode>
@@ -13042,7 +13042,7 @@
     <vendorCode>StR96</vendorCode>
     <price>46490.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7444">
     <vendorCode>L300</vendorCode>
@@ -13960,7 +13960,7 @@
     <vendorCode>PK2</vendorCode>
     <price>82540.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7682">
     <vendorCode>PK1</vendorCode>
@@ -15064,7 +15064,7 @@
     <vendorCode>19-00-20</vendorCode>
     <price>10950.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-7916">
     <vendorCode>19-00-28</vendorCode>
@@ -15472,7 +15472,7 @@
     <vendorCode>12-00-22</vendorCode>
     <price>430.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8008">
     <vendorCode>12-00-27</vendorCode>
@@ -15556,7 +15556,7 @@
     <vendorCode>06-00-70</vendorCode>
     <price>5330.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8027">
     <vendorCode>06-00-71</vendorCode>
@@ -15724,7 +15724,7 @@
     <vendorCode>M-RN 36</vendorCode>
     <price>82370.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8058">
     <vendorCode>M-RM 300</vendorCode>
@@ -16570,7 +16570,7 @@
     <vendorCode>Z7020</vendorCode>
     <price>43360.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8408">
     <vendorCode>MQ11-4x1250</vendorCode>
@@ -16996,7 +16996,7 @@
     <vendorCode>Mast-BG KZM 6 Compact</vendorCode>
     <price>784660.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8528">
     <vendorCode>TBS1250E3_400V</vendorCode>
@@ -17026,7 +17026,7 @@
     <vendorCode>CKT400x1000SAH8</vendorCode>
     <price>1702000.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8534">
     <vendorCode>CKT320/750SAM6</vendorCode>
@@ -17152,7 +17152,7 @@
     <vendorCode>04-01-21</vendorCode>
     <price>990.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8563">
     <vendorCode>04-00-13</vendorCode>
@@ -17944,7 +17944,7 @@
     <vendorCode>MT-RB25</vendorCode>
     <price>85460.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8789">
     <vendorCode>12T600(EP-1206)</vendorCode>
@@ -18064,13 +18064,13 @@
     <vendorCode>MT-RVP160-H</vendorCode>
     <price>101230.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8819">
     <vendorCode>MT-RVP160</vendorCode>
     <price>76860.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8820">
     <vendorCode>MT-RVP250-H</vendorCode>
@@ -18322,7 +18322,7 @@
     <vendorCode>6010XQ</vendorCode>
     <price>808360.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8885">
     <vendorCode>6010XQ-3KW</vendorCode>
@@ -18346,7 +18346,7 @@
     <vendorCode>MT_SBH80</vendorCode>
     <price>11140.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8889">
     <vendorCode>M-BS370SA</vendorCode>
@@ -18406,7 +18406,7 @@
     <vendorCode>15-02-30</vendorCode>
     <price>110470.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8900">
     <vendorCode>HRT3M+PRZYMIA</vendorCode>
@@ -18418,7 +18418,7 @@
     <vendorCode>04-03-63</vendorCode>
     <price>300.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8902">
     <vendorCode>07-05-67</vendorCode>
@@ -18430,7 +18430,7 @@
     <vendorCode>07-05-66</vendorCode>
     <price>4130.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8904">
     <vendorCode>02-03-27</vendorCode>
@@ -19078,7 +19078,7 @@
     <vendorCode>TA65/100L 400V PRO</vendorCode>
     <price>30890.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9045">
     <vendorCode>ZI-MKL620</vendorCode>
@@ -19930,7 +19930,7 @@
     <vendorCode>ZS-40B</vendorCode>
     <price>196720.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9244">
     <vendorCode>ECOB-70</vendorCode>
@@ -19990,7 +19990,7 @@
     <vendorCode>OS2400</vendorCode>
     <price>106860.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9267">
     <vendorCode>OS3500</vendorCode>
@@ -20086,13 +20086,13 @@
     <vendorCode>GQ45A</vendorCode>
     <price>66240.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9288">
     <vendorCode>GQ55A</vendorCode>
     <price>81830.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9289">
     <vendorCode>S024</vendorCode>
@@ -20332,7 +20332,7 @@
     <vendorCode>HBS260</vendorCode>
     <price>98790.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9366">
     <vendorCode>MET_BS712N 400V</vendorCode>
@@ -20344,7 +20344,7 @@
     <vendorCode>MET_BS712N 230V</vendorCode>
     <price>86400.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9368">
     <vendorCode>PS500</vendorCode>
@@ -20758,7 +20758,7 @@
     <vendorCode>HGS45</vendorCode>
     <price>90800.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9450">
     <vendorCode>ETB12-9450</vendorCode>
@@ -20776,13 +20776,13 @@
     <vendorCode>STANDARD 16 1490×1490</vendorCode>
     <price>93340.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9454">
     <vendorCode>STANDARD 16 2000×1000</vendorCode>
     <price>95170.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9455">
     <vendorCode>GF36</vendorCode>
@@ -20794,19 +20794,19 @@
     <vendorCode>MHP-20</vendorCode>
     <price>14100.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9457">
     <vendorCode>MT-HW16</vendorCode>
     <price>39230.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9458">
     <vendorCode>MT-HW25</vendorCode>
     <price>51310.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9461">
     <vendorCode>ETB25-9461</vendorCode>
@@ -20896,7 +20896,7 @@
     <vendorCode>MT-KM1000-2</vendorCode>
     <price>68930.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9490">
     <vendorCode>AP3</vendorCode>
@@ -20908,19 +20908,19 @@
     <vendorCode>GT4-10</vendorCode>
     <price>79750.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9492">
     <vendorCode>MT-RC16</vendorCode>
     <price>29700.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9493">
     <vendorCode>MT-RC25</vendorCode>
     <price>44470.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9494">
     <vendorCode>ETB40-9494</vendorCode>
@@ -20950,7 +20950,7 @@
     <vendorCode>WS32</vendorCode>
     <price>131460.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9499">
     <vendorCode>WS20B</vendorCode>
@@ -20968,7 +20968,7 @@
     <vendorCode>MT-VW330</vendorCode>
     <price>100660.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9530">
     <vendorCode>SC150</vendorCode>
@@ -20998,19 +20998,19 @@
     <vendorCode>MT-RVP160-DK</vendorCode>
     <price>82000.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9535">
     <vendorCode>MT-RVP240-H</vendorCode>
     <price>123500.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9536">
     <vendorCode>MT-RVP240-DK</vendorCode>
     <price>96180.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9537">
     <vendorCode>M-BS370SA 400V</vendorCode>
