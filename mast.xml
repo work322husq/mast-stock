@@ -21366,4 +21366,142 @@
     <price_special></price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
+  <offer id="mast-9573">
+    <vendorCode>M-PS 612</vendorCode>
+    <price>3401220.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9574">
+    <vendorCode>M-PS 6030</vendorCode>
+    <price>3401220.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9578">
+    <vendorCode>16_std_12_2990x1490_50</vendorCode>
+    <price>161050.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9579">
+    <vendorCode>16_std_12_1200x800_50</vendorCode>
+    <price>53070.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9580">
+    <vendorCode>16_std_8_1200x800_100</vendorCode>
+    <price>33860.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9583">
+    <vendorCode>08-01-09</vendorCode>
+    <price>600.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9588">
+    <vendorCode>03-00-90</vendorCode>
+    <price>570.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9589">
+    <vendorCode>03-00-61</vendorCode>
+    <price>80.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9605">
+    <vendorCode>DY12LP1</vendorCode>
+    <price>84203.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9609">
+    <vendorCode>H6TLG</vendorCode>
+    <price>8200.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9610">
+    <vendorCode>TA1102</vendorCode>
+    <price>590.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9611">
+    <vendorCode>04-00-24</vendorCode>
+    <price>180.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9612">
+    <vendorCode>TA4155</vendorCode>
+    <price>210.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
+  <offer id="mast-9613">
+    <vendorCode>TA4170</vendorCode>
+    <price>370.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9056">
+    <vendorCode>CTF69_230V</vendorCode>
+    <price>394660.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9057">
+    <vendorCode>CTF69ATC_230V</vendorCode>
+    <price>620250.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9620">
+    <vendorCode>MKS400SB</vendorCode>
+    <price>12370.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9621">
+    <vendorCode>PBS7</vendorCode>
+    <price>39680.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9622">
+    <vendorCode>TR-60</vendorCode>
+    <price>26410.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9625">
+    <vendorCode>STM350DSS</vendorCode>
+    <price>7200.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9626">
+    <vendorCode>SG1000RP</vendorCode>
+    <price>3144160.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9627">
+    <vendorCode>TURN_210x520_230V</vendorCode>
+    <price>82190.00</price>
+    <price_special></price_special>
+    <stock_quantity>0</stock_quantity>
+  </offer>
+  <offer id="mast-9628">
+    <vendorCode>M-FR 45M</vendorCode>
+    <price>132220.00</price>
+    <price_special></price_special>
+    <stock_quantity>99</stock_quantity>
+  </offer>
 </offers>
