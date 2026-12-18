@@ -2050,7 +2050,7 @@
     <vendorCode>MTY8-70DIAM</vendorCode>
     <price>4060.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-2576">
     <vendorCode>S400RK</vendorCode>
@@ -2314,7 +2314,7 @@
     <vendorCode>TA6500GKWX</vendorCode>
     <price>32120.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-2677">
     <vendorCode>YH3000</vendorCode>
@@ -3580,7 +3580,7 @@
     <vendorCode>MS6000ST</vendorCode>
     <price>2680.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-3444">
     <vendorCode>KSB30032Z48</vendorCode>
@@ -6784,7 +6784,7 @@
     <vendorCode>UBM305</vendorCode>
     <price>24030.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-4550">
     <vendorCode>AKM1020P</vendorCode>
@@ -13210,7 +13210,7 @@
     <vendorCode>BSG30PRO-HSS</vendorCode>
     <price>15060.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-7489">
     <vendorCode>BSG13PRO-HSS</vendorCode>
@@ -15910,7 +15910,7 @@
     <vendorCode>07-05-49</vendorCode>
     <price>6570.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8143">
     <vendorCode>07-02-58</vendorCode>
@@ -16600,7 +16600,7 @@
     <vendorCode>M-ESR-1300x1.5E</vendorCode>
     <price>121270.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8413">
     <vendorCode>S3IN1</vendorCode>
@@ -17026,7 +17026,7 @@
     <vendorCode>CKT400x1000SAH8</vendorCode>
     <price>1702000.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8534">
     <vendorCode>CKT320/750SAM6</vendorCode>
@@ -18184,7 +18184,7 @@
     <vendorCode>TA7350D</vendorCode>
     <price>55340.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8851">
     <vendorCode>PD_MT-PR-7T</vendorCode>
@@ -18346,7 +18346,7 @@
     <vendorCode>MT_SBH80</vendorCode>
     <price>11140.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8889">
     <vendorCode>M-BS370SA</vendorCode>
@@ -18430,7 +18430,7 @@
     <vendorCode>07-05-66</vendorCode>
     <price>4130.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8904">
     <vendorCode>02-03-27</vendorCode>
@@ -20086,7 +20086,7 @@
     <vendorCode>GQ45A</vendorCode>
     <price>66240.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9288">
     <vendorCode>GQ55A</vendorCode>
@@ -20260,7 +20260,7 @@
     <vendorCode>TA5000IW</vendorCode>
     <price>21400.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9349">
     <vendorCode>HTP-40/1250 DA53TX</vendorCode>
@@ -20632,7 +20632,7 @@
     <vendorCode>MT-HRI50-G</vendorCode>
     <price>381050.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9425">
     <vendorCode>log_lftr</vendorCode>
@@ -20662,7 +20662,7 @@
     <vendorCode>K3000</vendorCode>
     <price>13490.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9432">
     <vendorCode>WE-63T/1600_TP10S</vendorCode>
@@ -20782,7 +20782,7 @@
     <vendorCode>STANDARD 16 2000×1000</vendorCode>
     <price>95170.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9455">
     <vendorCode>GF36</vendorCode>
@@ -20818,13 +20818,13 @@
     <vendorCode>TM602</vendorCode>
     <price>18990.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9473">
     <vendorCode>TM600</vendorCode>
     <price>16900.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9462">
     <vendorCode>WB-14</vendorCode>
@@ -20848,7 +20848,7 @@
     <vendorCode>TM601</vendorCode>
     <price>13900.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9479">
     <vendorCode>MP0662</vendorCode>
@@ -21100,7 +21100,7 @@
     <vendorCode>UnR_4T</vendorCode>
     <price>76630.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9501">
     <vendorCode>HW-APB-4000</vendorCode>
@@ -21130,7 +21130,7 @@
     <vendorCode>HW-API-3500i</vendorCode>
     <price>15120.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9506">
     <vendorCode>HW-API-3750i</vendorCode>
@@ -21148,7 +21148,7 @@
     <vendorCode>HW-API-2500is</vendorCode>
     <price>26110.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9513">
     <vendorCode>HW-K08</vendorCode>
