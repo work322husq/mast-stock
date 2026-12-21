@@ -8302,7 +8302,7 @@
     <vendorCode>STM 450-700</vendorCode>
     <price>68200.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-5242">
     <vendorCode>LST 3314</vendorCode>
@@ -13294,7 +13294,7 @@
     <vendorCode>JHCF1-25</vendorCode>
     <price>48700.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-7517">
     <vendorCode>ZI-BHA1500DN</vendorCode>
@@ -20176,7 +20176,7 @@
     <vendorCode>16_std_12_1490x1490_100</vendorCode>
     <price>78690.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9314">
     <vendorCode>16_std_12_1200x800_100</vendorCode>
