@@ -7587,7 +7587,7 @@
   <offer id="mast-4943">
     <vendorCode>RD7500S(K)</vendorCode>
     <price>22990.00</price>
-    <price_special></price_special>
+    <price_special>15000.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4944">
@@ -7599,7 +7599,7 @@
   <offer id="mast-4945">
     <vendorCode>RD6500S(K)</vendorCode>
     <price>21900.00</price>
-    <price_special></price_special>
+    <price_special>15770.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-4949">
@@ -10203,19 +10203,19 @@
   <offer id="mast-6345">
     <vendorCode>SH-30</vendorCode>
     <price>269480.00</price>
-    <price_special>231250.00</price_special>
+    <price_special>216800.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6346">
     <vendorCode>SH-20</vendorCode>
     <price>206070.00</price>
-    <price_special></price_special>
+    <price_special>187860.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6347">
     <vendorCode>SH-15</vendorCode>
     <price>182290.00</price>
-    <price_special></price_special>
+    <price_special>166180.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6348">
@@ -10239,7 +10239,7 @@
   <offer id="mast-6351">
     <vendorCode>SHB-20</vendorCode>
     <price>39060.00</price>
-    <price_special></price_special>
+    <price_special>35410.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-6353">
@@ -13803,7 +13803,7 @@
   <offer id="mast-7641">
     <vendorCode>MAST DC15</vendorCode>
     <price>8100.00</price>
-    <price_special>6540.00</price_special>
+    <price_special>6980.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7642">
@@ -13821,7 +13821,7 @@
   <offer id="mast-7644">
     <vendorCode>MSC450SD+DC15</vendorCode>
     <price>61060.00</price>
-    <price_special></price_special>
+    <price_special>53130.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7645">
@@ -14223,19 +14223,19 @@
   <offer id="mast-7740">
     <vendorCode>SHB-30</vendorCode>
     <price>54630.00</price>
-    <price_special></price_special>
+    <price_special>48160.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7741">
     <vendorCode>SHB-50</vendorCode>
     <price>70700.00</price>
-    <price_special></price_special>
+    <price_special>63740.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7742">
     <vendorCode>SHB-75</vendorCode>
     <price>104440.00</price>
-    <price_special></price_special>
+    <price_special>92860.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-7743">
@@ -16215,7 +16215,7 @@
   <offer id="mast-8275">
     <vendorCode>SH-50</vendorCode>
     <price>453850.00</price>
-    <price_special></price_special>
+    <price_special>402130.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-8276">
@@ -19191,7 +19191,7 @@
   <offer id="mast-9073">
     <vendorCode>MSC90RD</vendorCode>
     <price>8840.00</price>
-    <price_special></price_special>
+    <price_special>7270.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9074">
@@ -19203,7 +19203,7 @@
   <offer id="mast-9075">
     <vendorCode>MSC350SD+DC15</vendorCode>
     <price>42100.00</price>
-    <price_special></price_special>
+    <price_special>36340.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9076">
@@ -19809,7 +19809,7 @@
   <offer id="mast-9197">
     <vendorCode>LZN-30</vendorCode>
     <price>344150.00</price>
-    <price_special></price_special>
+    <price_special>318830.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9198">
@@ -20049,7 +20049,7 @@
   <offer id="mast-9281">
     <vendorCode>GBE-10</vendorCode>
     <price>141550.00</price>
-    <price_special></price_special>
+    <price_special>133610.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9282">
@@ -20067,7 +20067,7 @@
   <offer id="mast-9284">
     <vendorCode>SPM-11DT</vendorCode>
     <price>306350.00</price>
-    <price_special></price_special>
+    <price_special>275320.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9285">
@@ -21351,13 +21351,13 @@
   <offer id="mast-9607">
     <vendorCode>K2500IS</vendorCode>
     <price>52690.00</price>
-    <price_special></price_special>
+    <price_special>29800.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9608">
     <vendorCode>KD133</vendorCode>
     <price>35200.00</price>
-    <price_special></price_special>
+    <price_special>17990.00</price_special>
     <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9614">
