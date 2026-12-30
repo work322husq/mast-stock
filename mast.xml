@@ -8962,7 +8962,7 @@
     <vendorCode>CJ6250YC/1500</vendorCode>
     <price>1095310.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-5537">
     <vendorCode>C6246Bx1500 (TC)</vendorCode>
@@ -11908,7 +11908,7 @@
     <vendorCode>ML500x1000 SH8</vendorCode>
     <price>1336450.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-6952">
     <vendorCode>PWM3KW50A</vendorCode>
@@ -15562,7 +15562,7 @@
     <vendorCode>06-00-71</vendorCode>
     <price>6700.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-8029">
     <vendorCode>06-00-04</vendorCode>
@@ -20206,7 +20206,7 @@
     <vendorCode>HTP-20/1000 DA53TX</vendorCode>
     <price>1643020.00</price>
     <price_special></price_special>
-    <stock_quantity>99</stock_quantity>
+    <stock_quantity>0</stock_quantity>
   </offer>
   <offer id="mast-9325">
     <vendorCode>RS75</vendorCode>
@@ -21154,7 +21154,7 @@
     <vendorCode>HW-K08</vendorCode>
     <price>256690.00</price>
     <price_special></price_special>
-    <stock_quantity>0</stock_quantity>
+    <stock_quantity>99</stock_quantity>
   </offer>
   <offer id="mast-9514">
     <vendorCode>HW-K08-RK</vendorCode>
